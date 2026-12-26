@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "id": "v-parrain",
+  "album_id": "jic-2026",
+  "type": "VIDEO",
+  "url": "assets/media/parrain-2026.mp4",
+  "vignette": "assets/media/parrain-2026.jpg",
+  "legende": "Le parrain : M. Issa Diawara"
+ },
+ {
+  "id": "v-marraine",
+  "album_id": "jic-2026",
+  "type": "VIDEO",
+  "url": "assets/media/marraine-2026.mp4",
+  "vignette": "assets/media/marraine-2026.jpg",
+  "legende": "La marraine : Mme Mbengue Aminata Diop"
+ }
+]

@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "issa-diawara",
+  "nom": "Issa Diawara",
+  "role": "Parrain de l'édition 2026",
+  "photo": "assets/media/parrain-portrait.jpg",
+  "video": "assets/media/parrain-2026.mp4",
+  "domaine": "Enseignement et conseil",
+  "accroche": "Transmettre, puis conseiller",
+  "texte": "Diplômé en sciences politiques et agrégé en économie et gestion, il a consacré une partie de sa carrière à l'enseignement supérieur. Ancien chef du département Information-Communication de l'IUT de Dijon, il est consultant en marketing et management, et s'engage dans le milieu associatif et humanitaire.",
+  "affiche": "assets/media/parrain-2026.jpg"
+ },
+ {
+  "id": "aminata-diop",
+  "nom": "Mbengue Aminata Diop",
+  "role": "Marraine de l'édition 2026",
+  "photo": "assets/media/marraine-portrait.jpg",
+  "video": "assets/media/marraine-2026.mp4",
+  "domaine": "Entrepreneuriat",
+  "accroche": "De Saint-Louis à Dijon, en passant par l'Italie",
+  "texte": "École primaire à Saint-Louis, études secondaires à Dakar, École nationale de secrétariat, puis formation à la programmation de gestion et à la comptabilité. Après des années dans une entreprise familiale, elle part en Italie en 2008 et rejoint la France en 2023, où elle exerce à son compte et conseille en santé, beauté et nutrition.",
+  "affiche": "assets/media/marraine-2026.jpg"
+ }
+]
