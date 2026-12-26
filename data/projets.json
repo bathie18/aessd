@@ -1,0 +1,71 @@
+[
+ {
+  "id": "journee-integration",
+  "titre": "Journée d'intégration et culturelle",
+  "statut": "EN_COURS",
+  "theme": "Culture",
+  "icone": "drum",
+  "date_debut": "2026-12-26",
+  "resume": "Le grand rendez-vous de l'année : accueillir les nouveaux et faire vivre la culture sénégalaise à Dijon.",
+  "description": "L'édition 2026 a pour parrain M. Issa Diawara et pour marraine Mme Mbengue Aminata Diop.",
+  "besoins": "Photos et vidéos de la journée à transmettre au bureau"
+ },
+ {
+  "id": "conference-pression",
+  "titre": "Conférence « Concilier études et pression sociale »",
+  "statut": "REALISE",
+  "theme": "Accompagnement",
+  "icone": "messages-square",
+  "date_debut": null,
+  "resume": "Un échange interactif sur les contraintes des étudiants, le séjour, l'intégration et les solutions.",
+  "description": "Conférence animée par Bathie Ndiaye pour les membres de l'AESSD : situations différentes, contraintes, goulots d'étranglement et pistes pour avancer.",
+  "besoins": ""
+ },
+ {
+  "id": "plateforme",
+  "titre": "La plateforme de l'AESSD",
+  "statut": "EN_COURS",
+  "theme": "Numérique",
+  "icone": "globe",
+  "date_debut": "2026-12-26",
+  "resume": "Un seul endroit pour s'informer, s'entraider et garder le lien entre anciens et nouveaux.",
+  "description": "Le code est ouvert et réutilisable : une autre association étudiante sénégalaise peut l'adapter à sa ville en modifiant un fichier de configuration.",
+  "besoins": "Photos des activités, relecteurs, référents par rubrique"
+ },
+ {
+  "id": "parrainage",
+  "titre": "Parrainage entre anciens et nouveaux",
+  "statut": "A_VENIR",
+  "theme": "Entraide",
+  "icone": "handshake",
+  "date_debut": null,
+  "resume": "Chaque nouvel arrivant peut compter sur un ancien pour ses premières semaines.",
+  "description": "Accueil à la gare, premières courses, démarches, codes de l'université : le parrain ou la marraine répond aux questions du quotidien. Les volontaires se signalent dans leur profil.",
+  "besoins": "Anciens et résidents volontaires",
+  "exemple": true
+ },
+ {
+  "id": "ateliers-numeriques",
+  "titre": "Ateliers numériques",
+  "statut": "A_VENIR",
+  "theme": "Formation",
+  "icone": "laptop",
+  "date_debut": "2027-01-16",
+  "resume": "Bureautique, cartographie, données, intelligence artificielle : apprendre entre membres.",
+  "description": "Des ateliers courts, en petits groupes, animés par des membres et des professionnels de la communauté.",
+  "besoins": "Une salle équipée, des animateurs",
+  "exemple": true
+ },
+ {
+  "id": "entretiens",
+  "titre": "Simulations d'entretien d'embauche",
+  "statut": "A_VENIR",
+  "theme": "Emploi",
+  "icone": "mic",
+  "date_debut": "2027-02-06",
+  "resume": "S'entraîner avec des professionnels et repartir avec des conseils précis.",
+  "description": "Relecture du CV, entretien blanc de 20 minutes, retour personnalisé.",
+  "besoins": "Professionnels disponibles une demi-journée",
+  "exemple": true
+ }
+]

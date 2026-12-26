@@ -1,0 +1,24 @@
+# Pile serveur : cp .env.exemple .env, compléter, puis docker compose up -d
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment: { POSTGRES_DB: aessd, POSTGRES_USER: aessd, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?à définir dans .env}" }
+    volumes: [pgdata:/var/lib/postgresql/data, ./database/01_schema.sql:/docker-entrypoint-initdb.d/20_schema.sql:ro]
+    ports: ["127.0.0.1:5432:5432"]   # QGIS : passer par un tunnel SSH
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U aessd -d aessd"], interval: 5s, retries: 20 }
+  api:
+    build: ./api
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql://aessd:${POSTGRES_PASSWORD}@db:5432/aessd
+      JWT_SECRET: ${JWT_SECRET:?à définir dans .env}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:?à définir dans .env}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?à définir dans .env}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080}
+      MEDIA_DIR: /app/media
+      DATA_DIR: /app/data
+    volumes: [media:/app/media, ./data:/app/data:ro]
+    depends_on: { db: { condition: service_healthy } }
+    ports: ["127.0.0.1:8000:8000"]   # à placer derrière un serveur HTTPS (Caddy, Nginx)
+volumes: { pgdata: {}, media: {} }

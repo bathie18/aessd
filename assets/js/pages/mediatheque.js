@@ -1,0 +1,12 @@
+(async function () {
+  const [albums, medias] = await Promise.all([A.db.lister("albums"), A.db.lister("medias")]), z = document.getElementById("liste"), f = document.getElementById("filtres"); let v = "";
+  if (A.peut("contenus")) document.getElementById("gerer").innerHTML = '<a class="btn or" href="espace.html#mediatheque">Gérer les albums</a>';
+  const de = (a) => medias.filter((m) => m.album_id === a.id && (!v || (v === "PHOTO") === (m.type === "PHOTO")));
+  const couv = (m) => m && A.urlSure(m.vignette || (m.type === "PHOTO" ? m.url : ""));
+  const nb = (n, t) => n ? `${n} ${t}${n > 1 ? "s" : ""}` : "";
+  const d = () => { f.innerHTML = [["", "Tout"], ["PHOTO", "Photos"], ["VIDEO", "Vidéos"]].map(([k, t]) => `<button class="puce" data-v="${k}" aria-pressed="${k === v}">${t}</button>`).join("");
+    z.innerHTML = albums.filter((a) => !v || de(a).length).sort((a, b) => b.date.localeCompare(a.date)).map((a) => { const m = de(a), c = couv(m.find(couv)); return `<button class="boite album" data-a="${A.esc(a.id)}"><span class="visuel">${c ? `<img src="${A.esc(c)}" alt="">` : A.icone("images")}</span><span class="corps"><strong style="font:600 1.25rem/1.25 var(--titre)">${A.esc(a.titre)}</strong><span class="meta">${A.date(a.date)}</span><span class="meta">${[nb(m.filter((x) => x.type === "PHOTO").length, "photo"), nb(m.filter((x) => x.type !== "PHOTO").length, "vidéo")].filter(Boolean).join(", ") || "Album vide"}${a.visibilite === "MEMBRES" ? ", réservé aux membres" : ""}</span></span></button>`; }).join("") || A.vide("Aucun album de ce type pour le moment."); A.icones(); };
+  const ouvrir = (id) => { const a = albums.find((x) => x.id === id); if (!a) return; const m = de(a), w = A.modale(a.titre, `${a.description ? `<p style="margin-bottom:1rem">${A.esc(a.description)}</p>` : ""}<div class="mosaique">${m.map((x, i) => `<button data-i="${i}" aria-label="${A.esc(x.legende || "Ouvrir")}">${couv(x) ? `<img src="${A.esc(couv(x))}" alt="" loading="lazy">` : ""}${x.type !== "PHOTO" ? `<span class="lect">${A.icone("play")}</span>` : ""}</button>`).join("") || A.vide("Cet album est vide.")}</div>`, "grande"); w.querySelector(".mosaique").onclick = (e) => { const b = e.target.closest("[data-i]"); if (b) A.voir(m, +b.dataset.i); }; };
+  f.onclick = (e) => { const b = e.target.closest("[data-v]"); if (b) { v = b.dataset.v; d(); } }; z.onclick = (e) => { const b = e.target.closest("[data-a]"); if (b) ouvrir(b.dataset.a); };
+  d(); if (location.hash) ouvrir(decodeURIComponent(location.hash.slice(1)));
+})();

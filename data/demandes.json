@@ -1,0 +1,26 @@
+[
+ {
+  "id": "ex-dem-1",
+  "type": "PROGRAMME",
+  "objet": "Simulations d'entretien d'embauche",
+  "nom": "Abdoulaye Seck",
+  "email": "exemple9@exemple.invalid",
+  "telephone": "",
+  "message": "Je cherche un stage pour l'été.",
+  "statut": "RECUE",
+  "cree_le": "2026-12-22T15:00",
+  "exemple": true
+ },
+ {
+  "id": "ex-dem-2",
+  "type": "PARTENARIAT",
+  "objet": "Partenariat",
+  "nom": "Entreprise locale (exemple)",
+  "email": "exemple@exemple.invalid",
+  "telephone": "",
+  "message": "Nous aimerions proposer des stages et animer un atelier CV.",
+  "statut": "RECUE",
+  "cree_le": "2026-12-23T09:00",
+  "exemple": true
+ }
+]

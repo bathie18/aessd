@@ -1,0 +1,274 @@
+[
+ {
+  "id": "l1",
+  "categorie": "CAMPUS",
+  "nom": "Résidence Crous Mansart",
+  "adresse": "94 boulevard Mansart",
+  "lat": 47.311568,
+  "lon": 5.061383
+ },
+ {
+  "id": "l2",
+  "categorie": "CAMPUS",
+  "nom": "Résidence Crous Montmuzard, pôle hébergement du Crous",
+  "adresse": "8 avenue Alain Savary",
+  "lat": 47.314059,
+  "lon": 5.068857
+ },
+ {
+  "id": "l3",
+  "categorie": "CAMPUS",
+  "nom": "Résidence Crous Antipodes",
+  "adresse": "13 rue Edgar Faure",
+  "lat": 47.310026,
+  "lon": 5.071922
+ },
+ {
+  "id": "l4",
+  "categorie": "CAMPUS",
+  "nom": "Cité de l'alternance (Crous)",
+  "adresse": "11 rue Edgar Faure",
+  "lat": 47.310388,
+  "lon": 5.071082
+ },
+ {
+  "id": "l5",
+  "categorie": "CAMPUS",
+  "nom": "Restaurant universitaire Montmuzard",
+  "adresse": "6 rue Recteur Marcel Bouchard",
+  "lat": 47.315314,
+  "lon": 5.070132
+ },
+ {
+  "id": "l6",
+  "categorie": "SERVICES",
+  "nom": "Préfecture de la Côte-d'Or, accueil et point d'accueil numérique",
+  "adresse": "53 rue de la Préfecture",
+  "lat": 47.324908,
+  "lon": 5.042442
+ },
+ {
+  "id": "l7",
+  "categorie": "SERVICES",
+  "nom": "Préfecture, Cité Dampierre (immigration et nationalité)",
+  "adresse": "6 rue Chancelier de l'Hospital",
+  "lat": 47.319386,
+  "lon": 5.045805
+ },
+ {
+  "id": "l8",
+  "categorie": "SERVICES",
+  "nom": "Caf de la Côte-d'Or",
+  "adresse": "8 boulevard Georges Clemenceau",
+  "lat": 47.327252,
+  "lon": 5.04771
+ },
+ {
+  "id": "l9",
+  "categorie": "SERVICES",
+  "nom": "Gare de Dijon-Ville",
+  "adresse": "Cour de la Gare",
+  "lat": 47.323314,
+  "lon": 5.028035
+ },
+ {
+  "id": "l10",
+  "categorie": "TOURISME",
+  "nom": "Palais des ducs et musée des Beaux-Arts",
+  "adresse": "Place de la Libération",
+  "lat": 47.321101,
+  "lon": 5.04127
+ },
+ {
+  "id": "l11",
+  "categorie": "TOURISME",
+  "nom": "Église Notre-Dame et sa chouette",
+  "adresse": "Place Notre-Dame",
+  "lat": 47.322445,
+  "lon": 5.040954
+ },
+ {
+  "id": "l12",
+  "categorie": "TOURISME",
+  "nom": "Cathédrale Saint-Bénigne",
+  "adresse": "Place Saint-Bénigne",
+  "lat": 47.321589,
+  "lon": 5.033635
+ },
+ {
+  "id": "l13",
+  "categorie": "TOURISME",
+  "nom": "Musée archéologique",
+  "adresse": "5 rue Docteur Maret",
+  "lat": 47.322166,
+  "lon": 5.034327
+ },
+ {
+  "id": "l14",
+  "categorie": "TOURISME",
+  "nom": "Musée de la Vie bourguignonne",
+  "adresse": "17 rue Sainte-Anne",
+  "lat": 47.31767,
+  "lon": 5.037391
+ },
+ {
+  "id": "l15",
+  "categorie": "TOURISME",
+  "nom": "Musée Magnin",
+  "adresse": "4 rue des Bons Enfants",
+  "lat": 47.320984,
+  "lon": 5.042182
+ },
+ {
+  "id": "l16",
+  "categorie": "TOURISME",
+  "nom": "Jardin de l'Arquebuse",
+  "adresse": "1 avenue Albert 1er",
+  "lat": 47.322035,
+  "lon": 5.028854
+ },
+ {
+  "id": "l17",
+  "categorie": "TOURISME",
+  "nom": "Puits de Moïse",
+  "adresse": "1 boulevard Chanoine Kir",
+  "lat": 47.321716,
+  "lon": 5.011112
+ },
+ {
+  "id": "l18",
+  "categorie": "TOURISME",
+  "nom": "Cité internationale de la gastronomie et du vin",
+  "adresse": "12 parvis de l'Unesco",
+  "lat": 47.317401,
+  "lon": 5.030448
+ },
+ {
+  "id": "l19",
+  "categorie": "TOURISME",
+  "nom": "Porte Guillaume et jardin Darcy",
+  "adresse": "Place Darcy",
+  "lat": 47.323395,
+  "lon": 5.033701
+ },
+ {
+  "id": "l20",
+  "categorie": "TOURISME",
+  "nom": "Auditorium",
+  "adresse": "11 boulevard de Verdun",
+  "lat": 47.327901,
+  "lon": 5.05307
+ },
+ {
+  "id": "l21",
+  "categorie": "TOURISME",
+  "nom": "Grand Théâtre",
+  "adresse": "Place du Théâtre",
+  "lat": 47.321299,
+  "lon": 5.043223
+ },
+ {
+  "id": "l22",
+  "categorie": "TOURISME",
+  "nom": "Lac Kir",
+  "adresse": "Avenue du Lac",
+  "lat": 47.326223,
+  "lon": 4.986233
+ },
+ {
+  "id": "l23",
+  "categorie": "TOURISME",
+  "nom": "Le Consortium, centre d'art",
+  "adresse": "37 rue de Longvic",
+  "lat": 47.31325,
+  "lon": 5.045688
+ },
+ {
+  "id": "l24",
+  "categorie": "COMMERCE",
+  "nom": "Halles de Dijon (marché)",
+  "adresse": "Rue Odebert",
+  "lat": 47.323567,
+  "lon": 5.039321
+ },
+ {
+  "id": "l25",
+  "categorie": "COMMERCE",
+  "nom": "Centre commercial de la Toison d'Or",
+  "adresse": "Arrêt de tram Toison d'Or",
+  "lat": 47.35539,
+  "lon": 5.052322
+ },
+ {
+  "id": "l26",
+  "categorie": "COMMERCE",
+  "nom": "Commerces de Quetigny",
+  "adresse": "Arrêt de tram Quetigny Centre",
+  "lat": 47.313853,
+  "lon": 5.110018
+ },
+ {
+  "id": "l27",
+  "categorie": "SPORT",
+  "nom": "Parc municipal des sports Gaston-Gérard",
+  "adresse": "Dijon",
+  "lat": 47.323478,
+  "lon": 5.065239
+ },
+ {
+  "id": "l28",
+  "categorie": "SPORT",
+  "nom": "Piscine olympique",
+  "adresse": "Arrêt de tram Piscine olympique",
+  "lat": 47.315004,
+  "lon": 5.081863
+ },
+ {
+  "id": "l29",
+  "categorie": "SPORT",
+  "nom": "Piscine des Grésilles",
+  "adresse": "Dijon",
+  "lat": 47.336465,
+  "lon": 5.063339
+ },
+ {
+  "id": "l30",
+  "categorie": "HOTEL",
+  "nom": "Grand Hôtel La Cloche",
+  "adresse": "14 place Darcy",
+  "lat": 47.3238,
+  "lon": 5.034
+ },
+ {
+  "id": "l31",
+  "categorie": "HOTEL",
+  "nom": "Hôtel Oceania Le Jura",
+  "adresse": "14 avenue Maréchal-Foch",
+  "lat": 47.323625,
+  "lon": 5.030302
+ },
+ {
+  "id": "l32",
+  "categorie": "HOTEL",
+  "nom": "Hôtel Wilson",
+  "adresse": "1 rue de Longvic",
+  "lat": 47.315796,
+  "lon": 5.044328
+ },
+ {
+  "id": "l33",
+  "categorie": "HOTEL",
+  "nom": "Mercure Dijon Centre Clemenceau",
+  "adresse": "22 boulevard de la Marne",
+  "lat": 47.328037,
+  "lon": 5.051564
+ },
+ {
+  "id": "l34",
+  "categorie": "HOTEL",
+  "nom": "Hôtel des Ducs",
+  "adresse": "5 rue Lamonnoye",
+  "lat": 47.321769,
+  "lon": 5.043614
+ }
+]

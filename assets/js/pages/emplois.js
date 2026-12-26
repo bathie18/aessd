@@ -1,0 +1,9 @@
+(async function () {
+  const O = A.F.O.type_offre, $ = (i) => document.getElementById(i); let l = await A.db.lister("offres"), v = "";
+  const contact = (c) => !c ? "" : c.includes("@") ? `mailto:${c}` : `tel:${c.replace(/[^\d+]/g, "")}`;
+  const d = () => { const q = A.sansAccent($("q").value), auj = new Date().toISOString().slice(0, 10);
+    $("filtres").innerHTML = [["", "Toutes"], ...Object.entries(O)].map(([k, t]) => `<button class="puce" data-v="${k}" aria-pressed="${k === v}">${t}</button>`).join("");
+    $("liste").innerHTML = l.filter((o) => (!v || o.type === v) && (!o.date_limite || o.date_limite >= auj) && A.sansAccent(`${o.titre} ${o.employeur} ${o.lieu} ${o.description}`).includes(q)).map((o) => `<article class="boite"><p><span class="etq">${O[o.type]}</span></p><h3>${A.esc(o.titre)}${A.ex(o)}</h3><p class="meta"><span>${A.icone("building-2")}${A.esc(o.employeur)}</span><span>${A.icone("map-pin")}${A.esc(o.lieu)}</span></p><p>${A.esc(o.description)}</p><p class="meta">${o.rythme ? `<span>${A.icone("clock")}${A.esc(o.rythme)}</span>` : ""}${o.remuneration ? `<span>${A.icone("wallet")}${A.esc(o.remuneration)}</span>` : ""}</p><div class="bas">${o.lien ? `<a class="btn vert petit" href="${A.esc(A.urlSure(o.lien))}" target="_blank" rel="noopener">Voir l'offre</a>` : ""}${o.contact ? `<a class="btn petit" href="${A.esc(contact(o.contact))}">Contacter</a>` : ""}${o.date_limite ? `<span class="meta">Avant le ${A.date(o.date_limite)}</span>` : ""}</div></article>`).join("") || A.vide("Aucune offre ne correspond pour le moment."); A.icones(); };
+  $("filtres").onclick = (e) => { const b = e.target.closest("[data-v]"); if (b) { v = b.dataset.v; d(); } }; $("q").oninput = d;
+  $("publier").onclick = () => A.publier("offres", async () => { l = await A.db.lister("offres"); d(); }, { type: "JOB" }); d();
+})();

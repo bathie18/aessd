@@ -1,0 +1,56 @@
+[
+ {
+  "id": "jic-2026",
+  "titre": "Journée d'intégration et culturelle 2026",
+  "type": "Culture",
+  "debut": "2026-12-26T14:00",
+  "date_seule": true,
+  "lieu": "Dijon, lieu communiqué par le bureau",
+  "description": "Parrain : M. Issa Diawara. Marraine : Mme Mbengue Aminata Diop.",
+  "album_id": "jic-2026"
+ },
+ {
+  "id": "conference-pression",
+  "titre": "Conférence « Concilier études et pression sociale »",
+  "type": "Conférence",
+  "debut": "2026-10-15T18:00",
+  "date_seule": true,
+  "date_libelle": "Automne 2026",
+  "lieu": "Dijon",
+  "description": "Échange interactif animé par Bathie Ndiaye."
+ },
+ {
+  "id": "atelier-num-1",
+  "titre": "Atelier numérique : CV et profil en ligne",
+  "type": "Atelier",
+  "debut": "2027-01-16T14:00",
+  "fin": "2027-01-16T17:00",
+  "lieu": "Campus Montmuzard, Dijon",
+  "lat": 47.314059,
+  "lon": 5.068857,
+  "description": "Apportez votre ordinateur et une version de votre CV.",
+  "inscription": true,
+  "exemple": true
+ },
+ {
+  "id": "entretiens-1",
+  "titre": "Simulations d'entretien d'embauche",
+  "type": "Atelier",
+  "debut": "2027-02-06T09:30",
+  "fin": "2027-02-06T12:30",
+  "lieu": "Dijon centre",
+  "description": "Entretiens blancs de 20 minutes avec des professionnels.",
+  "inscription": true,
+  "exemple": true
+ },
+ {
+  "id": "independance-2027",
+  "titre": "Fête de l'Indépendance du Sénégal",
+  "type": "Culture",
+  "debut": "2027-04-04T12:00",
+  "date_seule": true,
+  "lieu": "Dijon",
+  "description": "Repas partagé, musique et tournoi de football entre associations.",
+  "exemple": true
+ }
+]

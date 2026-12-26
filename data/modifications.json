@@ -1,0 +1,14 @@
+[
+ {
+  "id": "ex-mod-1",
+  "membre_id": "ex-m-6",
+  "nom": "Mariama Ba",
+  "champs": {
+   "niveau": "Master 2",
+   "quartier": "Centre-ville"
+  },
+  "statut": "EN_ATTENTE",
+  "cree_le": "2026-12-23T11:00",
+  "exemple": true
+ }
+]
